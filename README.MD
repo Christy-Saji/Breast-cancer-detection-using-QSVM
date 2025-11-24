@@ -3,14 +3,6 @@
 
 This repository contains a complete quantum–classical hybrid machine learning system designed to classify breast cancer tumors using the Wisconsin Breast Cancer Dataset. The project includes a fully interactive Streamlit dashboard that visualizes dataset statistics, model performance, confusion matrices, accuracy comparisons, and more. A Quantum Support Vector Machine (QSVM) using Qiskit is combined with classical methods such as Random Forest and Logistic Regression meta-learning to create a powerful hybrid prediction system.
 
----
-
-## 📂 Project Structure 
-
-   ├── app.py 
-   ├── quantum_classifier.py
-   └──requirements.txt 
-
 
 ## 🚀 Features
 
@@ -55,20 +47,20 @@ Run the App
 streamlit run app.py
 
 
-🧠 Model Workflow
+###🧠 Model Workflow
 
-Load Breast Cancer dataset
+-Load Breast Cancer dataset
 
-Apply StandardScaler
+-Apply StandardScaler
 
-Apply PCA → reduce to chosen qubits
+-Apply PCA → reduce to chosen qubits
 
-Train QSVM with quantum kernel
+-Train QSVM with quantum kernel
 
-Train Random Forest for comparison
+-Train Random Forest for comparison
 
-Train Meta-model on quantum predictions
+-Train Meta-model on quantum predictions
 
-Evaluate on hold-out test set
+-Evaluate on hold-out test set
 
-Display results in Streamlit dashboard
+-Display results in Streamlit dashboard
